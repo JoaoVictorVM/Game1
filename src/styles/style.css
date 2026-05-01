@@ -1,0 +1,9 @@
+@import "globals/normalize.css";
+@import "globals/variables.css";
+
+@import "components/game.css";
+
+body {
+  background-color: var(--background-color);
+  font-family: "Press Start 2P", cursive;
+}
